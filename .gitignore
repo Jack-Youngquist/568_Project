@@ -4,3 +4,5 @@ data/
 *.h5
 *.zip
 __pycache__/
+.venv/
+
