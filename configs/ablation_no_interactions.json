@@ -1,0 +1,28 @@
+{
+  "exp_name": "hac_deepfm_no_interactions",
+  "model": {
+    "emb_dim": 32,
+    "hidden_dim": 64,
+    "use_svd_init": true,
+    "use_hierarchy": true,
+    "use_code_attn": true,
+    "use_fm": false,
+    "use_cross_mlp": false,
+    "use_counts": false,
+    "use_wide": true,
+    "code_dropout": 0.20,
+    "dropout": 0.50
+  },
+  "training": {
+    "epochs": 10,
+    "cosine_t_max": 20,
+    "batch_size": 256,
+    "lr": 0.0008,
+    "wide_lr_mult": 3.0,
+    "l2_wide": 0.0005,
+    "l2_emb": 0.0005,
+    "wd_dense": 0.03,
+    "grad_clip": 2.0,
+    "monitor": "combined"
+  }
+}

@@ -5,4 +5,8 @@ data/
 *.zip
 __pycache__/
 .venv/
+output/smoke/
+*.ckpt
+*.npz
+
 
