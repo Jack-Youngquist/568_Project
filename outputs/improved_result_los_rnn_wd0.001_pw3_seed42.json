@@ -1,0 +1,15 @@
+{
+ "task": "los",
+ "model": "rnn",
+ "seed": 42,
+ "epochs": 10,
+ "positive_weight": 3,
+ "weight_decay": 0.001,
+ "train_seconds": 51,
+ "test_auroc": 0.6171,
+ "test_auprc": 0.304,
+ "tn": 2528,
+ "fp": 998,
+ "fn": 561,
+ "tp": 413
+}

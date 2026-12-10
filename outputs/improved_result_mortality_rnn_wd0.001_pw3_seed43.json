@@ -1,0 +1,15 @@
+{
+ "task": "mortality",
+ "model": "rnn",
+ "seed": 43,
+ "epochs": 10,
+ "positive_weight": 3,
+ "weight_decay": 0.001,
+ "train_seconds": 55,
+ "test_auroc": 0.8718,
+ "test_auprc": 0.4505,
+ "tn": 4233,
+ "fp": 74,
+ "fn": 121,
+ "tp": 72
+}

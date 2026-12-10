@@ -9,6 +9,20 @@ Run the baseline for each task (10 epochs) with the three seeds required for the
 Run improved model components (10 epochs)
     python improved_synthetc_mimic3_rnn.py --task mortality --seed 42 --pos_weight 3 --weight_decay .001    #test on 43 and 44 as well, depending on goal may also try to test different positive weight values
     etc
+
+To Run all cases back-to-back in PowerShell paste the following lines:
+    1..3 | ForEach-Object {
+        $seed = 41 + $_
+
+        # Mortality: baseline, then modified weighted RNN
+        python baseline_synthetic_mimic3_rnn.py --task mortality --model rnn --seed $seed
+        python improved_synthetic_mimic3_rnn.py --task mortality --model rnn --seed $seed --pos_weight 3 --weight_decay 0.001
+
+        # LOS: baseline, then modified RNN
+        python baseline_synthetic_mimic3_rnn.py --task los --model rnn --seed $seed
+        python improved_synthetic_mimic3_rnn.py --task los --model rnn --seed $seed --pos_weight 3 --weight_decay 0.001
+    }
+
 Both tasks use the same cohort of 45,006 admissions and the same split 36,011 / 4,495 / 4,500.
 if base results vary from baseline check if cudo selected a device, gpu time and cpu auroc can vary
 Author: Jack Youngquist
@@ -170,7 +184,7 @@ def main():
         - dropout: 0.5 (default: 0.5)
     '''
     set_seed(args.seed) # set the seed to default (42) or the passed in seed (42,43,44) for reproducibility
-    model = MODELS[args.model]( # initialize the model based on the passed in model type (rnn, retain, transformer)
+    model = MODELS[args.model]( # initialize the model based on the passed in model type (rnn, retain, transformer), the current hyper parameters are set to modify rnn and may not apply to the others
         dataset=sample_dataset, # pass in the dataset to the model
         feature_keys=["conditions", "procedures", "drugs"], # specify the feature keys to be used in the model
         label_key="label", # specify the label key to be used in the model
