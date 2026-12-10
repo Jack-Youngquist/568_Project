@@ -1,0 +1,900 @@
+{
+  "global_top_codes": {
+    "conditions": {
+      "highest_risk": [
+        {
+          "code": "V667",
+          "label": "V667 (Palliative care)",
+          "test_count": 35,
+          "mean_contrib": 0.0324,
+          "mean_attn": 0.0895
+        },
+        {
+          "code": "0389",
+          "label": "0389 (Unspecified septicemia)",
+          "test_count": 157,
+          "mean_contrib": 0.0323,
+          "mean_attn": 0.1024
+        },
+        {
+          "code": "4275",
+          "label": "4275 (Cardiac arrest)",
+          "test_count": 90,
+          "mean_contrib": 0.0317,
+          "mean_attn": 0.1128
+        },
+        {
+          "code": "3569",
+          "label": "3569 (Neuropathy NOS)",
+          "test_count": 26,
+          "mean_contrib": 0.0305,
+          "mean_attn": 0.1001
+        },
+        {
+          "code": "3484",
+          "label": "3484 (Brain compression)",
+          "test_count": 53,
+          "mean_contrib": 0.0267,
+          "mean_attn": 0.1224
+        },
+        {
+          "code": "7070",
+          "label": "7070 (Pressure ulcer)",
+          "test_count": 13,
+          "mean_contrib": 0.0256,
+          "mean_attn": 0.1174
+        },
+        {
+          "code": "2765",
+          "label": "2765 (Volume depletion)",
+          "test_count": 111,
+          "mean_contrib": 0.0238,
+          "mean_attn": 0.1214
+        },
+        {
+          "code": "7291",
+          "label": "7291 (Myalgia / myositis)",
+          "test_count": 17,
+          "mean_contrib": 0.0236,
+          "mean_attn": 0.112
+        }
+      ],
+      "most_protective": [
+        {
+          "code": "51881",
+          "label": "51881 (Acute respiratory failure)",
+          "test_count": 414,
+          "mean_contrib": -0.0211,
+          "mean_attn": 0.1071
+        },
+        {
+          "code": "41412",
+          "label": "41412",
+          "test_count": 10,
+          "mean_contrib": -0.0204,
+          "mean_attn": 0.1077
+        },
+        {
+          "code": "3051",
+          "label": "3051",
+          "test_count": 316,
+          "mean_contrib": -0.0204,
+          "mean_attn": 0.1101
+        },
+        {
+          "code": "E8788",
+          "label": "E8788",
+          "test_count": 149,
+          "mean_contrib": -0.0202,
+          "mean_attn": 0.1118
+        },
+        {
+          "code": "4254",
+          "label": "4254",
+          "test_count": 121,
+          "mean_contrib": -0.0189,
+          "mean_attn": 0.0889
+        }
+      ]
+    },
+    "procedures": {
+      "highest_risk": [
+        {
+          "code": "4673",
+          "label": "4673 (Small bowel suture)",
+          "test_count": 11,
+          "mean_contrib": 0.0218,
+          "mean_attn": 0.3739
+        },
+        {
+          "code": "022",
+          "label": "022 (Ventriculostomy)",
+          "test_count": 35,
+          "mean_contrib": 0.0205,
+          "mean_attn": 0.4071
+        },
+        {
+          "code": "5411",
+          "label": "5411 (Exploratory laparotomy)",
+          "test_count": 27,
+          "mean_contrib": 0.0191,
+          "mean_attn": 0.4531
+        },
+        {
+          "code": "4131",
+          "label": "4131 (Bone marrow biopsy)",
+          "test_count": 12,
+          "mean_contrib": 0.0179,
+          "mean_attn": 0.3814
+        },
+        {
+          "code": "8102",
+          "label": "8102 (Cervical fusion)",
+          "test_count": 29,
+          "mean_contrib": 0.0172,
+          "mean_attn": 0.2793
+        },
+        {
+          "code": "9960",
+          "label": "9960 (CPR)",
+          "test_count": 44,
+          "mean_contrib": 0.0171,
+          "mean_attn": 0.3019
+        },
+        {
+          "code": "9671",
+          "label": "9671 (Mech. ventilation <96h)",
+          "test_count": 706,
+          "mean_contrib": 0.015,
+          "mean_attn": 0.3388
+        },
+        {
+          "code": "3891",
+          "label": "3891 (Arterial catheterization)",
+          "test_count": 265,
+          "mean_contrib": 0.0149,
+          "mean_attn": 0.2652
+        }
+      ],
+      "most_protective": [
+        {
+          "code": "8841",
+          "label": "8841",
+          "test_count": 163,
+          "mean_contrib": -0.0204,
+          "mean_attn": 0.3914
+        },
+        {
+          "code": "8674",
+          "label": "8674",
+          "test_count": 26,
+          "mean_contrib": -0.0191,
+          "mean_attn": 0.2728
+        },
+        {
+          "code": "3615",
+          "label": "3615 (Coronary artery bypass)",
+          "test_count": 516,
+          "mean_contrib": -0.0191,
+          "mean_attn": 0.219
+        },
+        {
+          "code": "3961",
+          "label": "3961 (Extracorporeal circ.)",
+          "test_count": 912,
+          "mean_contrib": -0.0185,
+          "mean_attn": 0.2771
+        },
+        {
+          "code": "3972",
+          "label": "3972",
+          "test_count": 22,
+          "mean_contrib": -0.0184,
+          "mean_attn": 0.3884
+        }
+      ]
+    },
+    "drugs": {
+      "highest_risk": [
+        {
+          "code": "00409606211",
+          "label": "00409606211 (Morphine Sulfate)",
+          "test_count": 56,
+          "mean_contrib": 0.1434,
+          "mean_attn": 0.1597
+        },
+        {
+          "code": "00074606211",
+          "label": "00074606211 (Morphine Sulfate)",
+          "test_count": 25,
+          "mean_contrib": 0.1292,
+          "mean_attn": 0.147
+        },
+        {
+          "code": "00067434504",
+          "label": "00067434504 (Scopolamine Patch)",
+          "test_count": 49,
+          "mean_contrib": 0.0749,
+          "mean_attn": 0.0677
+        },
+        {
+          "code": "10019055302",
+          "label": "10019055302 (Scopolamine Patch)",
+          "test_count": 13,
+          "mean_contrib": 0.0444,
+          "mean_attn": 0.0571
+        },
+        {
+          "code": "00074144304",
+          "label": "00074144304 (Norepinephrine)",
+          "test_count": 65,
+          "mean_contrib": 0.0421,
+          "mean_attn": 0.0427
+        },
+        {
+          "code": "00074771503",
+          "label": "00074771503 (Mannitol)",
+          "test_count": 13,
+          "mean_contrib": 0.0389,
+          "mean_attn": 0.1114
+        },
+        {
+          "code": "58177025504",
+          "label": "58177025504 (Hyoscyamine)",
+          "test_count": 15,
+          "mean_contrib": 0.0354,
+          "mean_attn": 0.052
+        },
+        {
+          "code": "00338101102",
+          "label": "00338101102 (DopAmine)",
+          "test_count": 44,
+          "mean_contrib": 0.0349,
+          "mean_attn": 0.0322
+        }
+      ],
+      "most_protective": [
+        {
+          "code": "00056017275",
+          "label": "00056017275 (Warfarin)",
+          "test_count": 450,
+          "mean_contrib": -0.0223,
+          "mean_attn": 0.0203
+        },
+        {
+          "code": "51079090520",
+          "label": "51079090520 (Phenytoin)",
+          "test_count": 105,
+          "mean_contrib": -0.0199,
+          "mean_attn": 0.0494
+        },
+        {
+          "code": "00045152510",
+          "label": "00045152510 (Levofloxacin)",
+          "test_count": 277,
+          "mean_contrib": -0.019,
+          "mean_attn": 0.0379
+        },
+        {
+          "code": "51079001920",
+          "label": "51079001920 (Docusate Sodium)",
+          "test_count": 295,
+          "mean_contrib": -0.018,
+          "mean_attn": 0.0727
+        },
+        {
+          "code": "00025540134",
+          "label": "00025540134 (Zolpidem Tartrate)",
+          "test_count": 66,
+          "mean_contrib": -0.0179,
+          "mean_attn": 0.0618
+        }
+      ]
+    }
+  },
+  "case_studies": {
+    "true_positives": [
+      {
+        "visit_id": "121980",
+        "patient_id": "21179",
+        "y_true": 1,
+        "y_prob": 0.8068,
+        "n_conditions": 5,
+        "n_procedures": 5,
+        "n_drugs": 55,
+        "top_codes": {
+          "conditions": [
+            [
+              "0414",
+              "0414",
+              0.2,
+              0.0042
+            ],
+            [
+              "5715",
+              "5715",
+              0.2025,
+              0.0021
+            ],
+            [
+              "56210",
+              "56210",
+              0.1959,
+              0.0009
+            ]
+          ],
+          "procedures": [
+            [
+              "9671",
+              "9671 (Mech. ventilation <96h)",
+              0.2009,
+              0.0111
+            ],
+            [
+              "9390",
+              "9390",
+              0.195,
+              0.0072
+            ],
+            [
+              "3806",
+              "3806",
+              0.2023,
+              -0.003
+            ]
+          ],
+          "drugs": [
+            [
+              "00409606211",
+              "00409606211 (Morphine Sulfate)",
+              0.0611,
+              0.125
+            ],
+            [
+              "00074606211",
+              "00074606211 (Morphine Sulfate)",
+              0.049,
+              0.1133
+            ],
+            [
+              "00703115303",
+              "00703115303 (Norepinephrine)",
+              0.0257,
+              0.0307
+            ]
+          ]
+        }
+      },
+      {
+        "visit_id": "108763",
+        "patient_id": "8482",
+        "y_true": 1,
+        "y_prob": 0.7952,
+        "n_conditions": 15,
+        "n_procedures": 6,
+        "n_drugs": 29,
+        "top_codes": {
+          "conditions": [
+            [
+              "78551",
+              "78551",
+              0.0674,
+              0.0155
+            ],
+            [
+              "80336",
+              "80336",
+              0.0706,
+              0.0093
+            ],
+            [
+              "570",
+              "570 (Acute liver necrosis)",
+              0.0705,
+              0.0072
+            ]
+          ],
+          "procedures": [
+            [
+              "9907",
+              "9907",
+              0.1659,
+              0.002
+            ],
+            [
+              "3404",
+              "3404",
+              0.1708,
+              0.0018
+            ],
+            [
+              "3893",
+              "3893 (Venous catheterization)",
+              0.1731,
+              0.0014
+            ]
+          ],
+          "drugs": [
+            [
+              "00074606211",
+              "00074606211 (Morphine Sulfate)",
+              0.0922,
+              0.11
+            ],
+            [
+              "00067434504",
+              "00067434504 (Scopolamine Patch)",
+              0.0603,
+              0.072
+            ],
+            [
+              "00074781124",
+              "00074781124 (Metronidazole)",
+              0.0376,
+              0.0173
+            ]
+          ]
+        }
+      },
+      {
+        "visit_id": "129561",
+        "patient_id": "28378",
+        "y_true": 1,
+        "y_prob": 0.7916,
+        "n_conditions": 30,
+        "n_procedures": 26,
+        "n_drugs": 217,
+        "top_codes": {
+          "conditions": [
+            [
+              "0389",
+              "0389 (Unspecified septicemia)",
+              0.0374,
+              0.0114
+            ],
+            [
+              "78552",
+              "78552 (Septic shock)",
+              0.0354,
+              0.0082
+            ],
+            [
+              "99592",
+              "99592 (Severe sepsis)",
+              0.0348,
+              0.0072
+            ]
+          ],
+          "procedures": [
+            [
+              "9960",
+              "9960 (CPR)",
+              0.0397,
+              0.0066
+            ],
+            [
+              "3891",
+              "3891 (Arterial catheterization)",
+              0.0415,
+              0.0054
+            ],
+            [
+              "9604",
+              "9604 (Endotracheal intubation)",
+              0.0422,
+              0.0038
+            ]
+          ],
+          "drugs": [
+            [
+              "63323030201",
+              "63323030201 (Vasopressin)",
+              0.0061,
+              0.0135
+            ],
+            [
+              "00703115303",
+              "00703115303 (Norepinephrine)",
+              0.0073,
+              0.0125
+            ],
+            [
+              "00517293025",
+              "00517293025 (Sodium Chloride)",
+              0.006,
+              0.0106
+            ]
+          ]
+        }
+      }
+    ],
+    "false_positives": [
+      {
+        "visit_id": "124591",
+        "patient_id": "23683",
+        "y_true": 0,
+        "y_prob": 0.7189,
+        "n_conditions": 6,
+        "n_procedures": 4,
+        "n_drugs": 25,
+        "top_codes": {
+          "conditions": [
+            [
+              "85405",
+              "85405",
+              0.1728,
+              0.0095
+            ],
+            [
+              "51889",
+              "51889",
+              0.1661,
+              0.0086
+            ],
+            [
+              "56981",
+              "56981",
+              0.1647,
+              0.0018
+            ]
+          ],
+          "procedures": [
+            [
+              "3891",
+              "3891 (Arterial catheterization)",
+              0.2597,
+              0.0167
+            ],
+            [
+              "9671",
+              "9671 (Mech. ventilation <96h)",
+              0.2413,
+              0.0141
+            ],
+            [
+              "3893",
+              "3893 (Venous catheterization)",
+              0.2535,
+              0.0018
+            ]
+          ],
+          "drugs": [
+            [
+              "00074606211",
+              "00074606211 (Morphine Sulfate)",
+              0.109,
+              0.144
+            ],
+            [
+              "00074144304",
+              "00074144304 (Norepinephrine)",
+              0.0586,
+              0.0553
+            ],
+            [
+              "00074781124",
+              "00074781124 (Metronidazole)",
+              0.0442,
+              0.0228
+            ]
+          ]
+        }
+      },
+      {
+        "visit_id": "120552",
+        "patient_id": "19798",
+        "y_true": 0,
+        "y_prob": 0.701,
+        "n_conditions": 8,
+        "n_procedures": 17,
+        "n_drugs": 83,
+        "top_codes": {
+          "conditions": [
+            [
+              "0389",
+              "0389 (Unspecified septicemia)",
+              0.1345,
+              0.02
+            ],
+            [
+              "99592",
+              "99592 (Severe sepsis)",
+              0.1251,
+              0.0127
+            ],
+            [
+              "7907",
+              "7907",
+              0.1199,
+              0.0065
+            ]
+          ],
+          "procedures": [
+            [
+              "9604",
+              "9604 (Endotracheal intubation)",
+              0.0635,
+              0.0066
+            ],
+            [
+              "9905",
+              "9905",
+              0.0611,
+              0.0053
+            ],
+            [
+              "3895",
+              "3895",
+              0.0578,
+              0.0038
+            ]
+          ],
+          "drugs": [
+            [
+              "00703115303",
+              "00703115303 (Norepinephrine)",
+              0.0185,
+              0.0219
+            ],
+            [
+              "00075245101",
+              "00075245101 (Desmopressin Acetate)",
+              0.0154,
+              0.0178
+            ],
+            [
+              "00074438220",
+              "00074438220 (Cisatracurium Besylate)",
+              0.0155,
+              0.0178
+            ]
+          ]
+        }
+      },
+      {
+        "visit_id": "114263",
+        "patient_id": "13765",
+        "y_true": 0,
+        "y_prob": 0.6807,
+        "n_conditions": 4,
+        "n_procedures": 2,
+        "n_drugs": 2,
+        "top_codes": {
+          "conditions": [
+            [
+              "2765",
+              "2765 (Volume depletion)",
+              0.2408,
+              0.0385
+            ],
+            [
+              "5121",
+              "5121",
+              0.2306,
+              0.004
+            ],
+            [
+              "5845",
+              "5845",
+              0.2415,
+              -0.0007
+            ]
+          ],
+          "procedures": [
+            [
+              "9604",
+              "9604 (Endotracheal intubation)",
+              0.5164,
+              0.0196
+            ],
+            [
+              "5198",
+              "5198",
+              0.4836,
+              0.0121
+            ]
+          ],
+          "drugs": [
+            [
+              "00409606211",
+              "00409606211 (Morphine Sulfate)",
+              0.7849,
+              0.265
+            ],
+            [
+              "00338004902",
+              "00338004902 (NS)",
+              0.2151,
+              0.0061
+            ]
+          ]
+        }
+      }
+    ],
+    "false_negatives": [
+      {
+        "visit_id": "124398",
+        "patient_id": "23497",
+        "y_true": 1,
+        "y_prob": 0.0003,
+        "n_conditions": 3,
+        "n_procedures": 2,
+        "n_drugs": 1,
+        "top_codes": {
+          "conditions": [
+            [
+              "7904",
+              "7904",
+              0.348,
+              -0.0138
+            ],
+            [
+              "2859",
+              "2859 (Anemia, unspecified)",
+              0.3204,
+              -0.018
+            ],
+            [
+              "3051",
+              "3051",
+              0.3316,
+              -0.0442
+            ]
+          ],
+          "procedures": [
+            [
+              "5122",
+              "5122",
+              0.4863,
+              -0.0046
+            ],
+            [
+              "458",
+              "458",
+              0.5137,
+              -0.038
+            ]
+          ],
+          "drugs": [
+            [
+              "00173044202",
+              "00173044202 (Ondansetron)",
+              1.0,
+              -0.0247
+            ]
+          ]
+        }
+      },
+      {
+        "visit_id": "133782",
+        "patient_id": "32286",
+        "y_true": 1,
+        "y_prob": 0.0007,
+        "n_conditions": 5,
+        "n_procedures": 3,
+        "n_drugs": 6,
+        "top_codes": {
+          "conditions": [
+            [
+              "5715",
+              "5715",
+              0.1976,
+              0.0037
+            ],
+            [
+              "E8810",
+              "E8810",
+              0.2054,
+              -0.0036
+            ],
+            [
+              "E9352",
+              "E9352",
+              0.1986,
+              -0.0038
+            ]
+          ],
+          "procedures": [
+            [
+              "0094",
+              "0094",
+              0.3431,
+              0.0086
+            ],
+            [
+              "7771",
+              "7771",
+              0.3392,
+              0.0028
+            ],
+            [
+              "0159",
+              "0159",
+              0.3177,
+              -0.0043
+            ]
+          ],
+          "drugs": [
+            [
+              "00338004902",
+              "00338004902 (NS)",
+              0.1927,
+              0.005
+            ],
+            [
+              "00338069104",
+              "00338069104 (Potassium Chl 20 mEq / 1000 mL NS)",
+              0.1862,
+              -0.0025
+            ],
+            [
+              "00338004938",
+              "00338004938 (NS)",
+              0.1733,
+              -0.0088
+            ]
+          ]
+        }
+      },
+      {
+        "visit_id": "139646",
+        "patient_id": "37727",
+        "y_true": 1,
+        "y_prob": 0.001,
+        "n_conditions": 8,
+        "n_procedures": 1,
+        "n_drugs": 4,
+        "top_codes": {
+          "conditions": [
+            [
+              "5712",
+              "5712",
+              0.1262,
+              0.0153
+            ],
+            [
+              "2639",
+              "2639",
+              0.1251,
+              0.0105
+            ],
+            [
+              "4239",
+              "4239",
+              0.128,
+              0.0065
+            ]
+          ],
+          "procedures": [
+            [
+              "3961",
+              "3961 (Extracorporeal circ.)",
+              1.0,
+              -0.027
+            ]
+          ],
+          "drugs": [
+            [
+              "00054815624",
+              "00054815624 (Codeine Sulfate)",
+              0.2657,
+              -0.0025
+            ],
+            [
+              "51079075920",
+              "51079075920 (Atenolol)",
+              0.2337,
+              -0.0073
+            ],
+            [
+              "00338004938",
+              "00338004938 (NS)",
+              0.2338,
+              -0.0094
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

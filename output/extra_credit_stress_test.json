@@ -1,0 +1,73 @@
+{
+  "drop_rates": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "rnn": {
+    "0%": {
+      "auroc_mean": 0.8661,
+      "auroc_std": 0.0049,
+      "auprc_mean": 0.408,
+      "auprc_std": 0.0075
+    },
+    "10%": {
+      "auroc_mean": 0.856,
+      "auroc_std": 0.0058,
+      "auprc_mean": 0.3817,
+      "auprc_std": 0.0068
+    },
+    "20%": {
+      "auroc_mean": 0.8512,
+      "auroc_std": 0.009,
+      "auprc_mean": 0.3359,
+      "auprc_std": 0.0053
+    },
+    "30%": {
+      "auroc_mean": 0.8412,
+      "auroc_std": 0.0015,
+      "auprc_mean": 0.3312,
+      "auprc_std": 0.0096
+    },
+    "50%": {
+      "auroc_mean": 0.8138,
+      "auroc_std": 0.0047,
+      "auprc_mean": 0.3041,
+      "auprc_std": 0.0098
+    }
+  },
+  "hac_deepfm": {
+    "0%": {
+      "auroc_mean": 0.8723,
+      "auroc_std": 0.0072,
+      "auprc_mean": 0.4798,
+      "auprc_std": 0.0116
+    },
+    "10%": {
+      "auroc_mean": 0.8645,
+      "auroc_std": 0.0078,
+      "auprc_mean": 0.4505,
+      "auprc_std": 0.009
+    },
+    "20%": {
+      "auroc_mean": 0.8574,
+      "auroc_std": 0.0104,
+      "auprc_mean": 0.4059,
+      "auprc_std": 0.0208
+    },
+    "30%": {
+      "auroc_mean": 0.8439,
+      "auroc_std": 0.007,
+      "auprc_mean": 0.3965,
+      "auprc_std": 0.0104
+    },
+    "50%": {
+      "auroc_mean": 0.8149,
+      "auroc_std": 0.0112,
+      "auprc_mean": 0.352,
+      "auprc_std": 0.0127
+    }
+  }
+}

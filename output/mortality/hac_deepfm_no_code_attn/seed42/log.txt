@@ -1,0 +1,32 @@
+[load] 4.3s
+[cohort] task=mortality samples=45006 positives=1858 (4.13%) split=36011/4495/4500
+[prep] fit on train_ds + encoded splits in 4.5s
+[model] hac_deepfm_no_code_attn params=522,089
+epoch  0/10 | train_loss=0.3200 | val_auroc=0.7930 | val_auprc=0.2763 *best*
+epoch  1/10 | train_loss=0.1674 | val_auroc=0.8680 | val_auprc=0.4132 *best*
+epoch  2/10 | train_loss=0.1478 | val_auroc=0.8705 | val_auprc=0.4407 *best*
+epoch  3/10 | train_loss=0.1398 | val_auroc=0.8696 | val_auprc=0.4451 *best*
+epoch  4/10 | train_loss=0.1319 | val_auroc=0.8624 | val_auprc=0.4392
+epoch  5/10 | train_loss=0.1215 | val_auroc=0.8534 | val_auprc=0.4163
+epoch  6/10 | train_loss=0.1186 | val_auroc=0.8611 | val_auprc=0.4025
+epoch  7/10 | train_loss=0.1110 | val_auroc=0.8510 | val_auprc=0.4107
+epoch  8/10 | train_loss=0.0981 | val_auroc=0.8562 | val_auprc=0.4074
+epoch  9/10 | train_loss=0.0937 | val_auroc=0.8519 | val_auprc=0.3888
+{
+  "task": "mortality",
+  "model": "hac_deepfm_no_code_attn",
+  "seed": 42,
+  "epochs": 10,
+  "best_epoch": 3,
+  "params": 522089,
+  "train_seconds": 17.6,
+  "infer_ms_per_1k": 10.36,
+  "val_auroc": 0.8696,
+  "val_auprc": 0.4451,
+  "test_auroc": 0.8714,
+  "test_auprc": 0.4616,
+  "tn": 4281,
+  "fp": 26,
+  "fn": 135,
+  "tp": 58
+}

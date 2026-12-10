@@ -1,0 +1,18 @@
+{
+  "task": "los",
+  "model": "hac_deepfm",
+  "seed": 44,
+  "epochs": 10,
+  "best_epoch": 2,
+  "params": 523769,
+  "train_seconds": 27.5,
+  "infer_ms_per_1k": 21.01,
+  "val_auroc": 0.599,
+  "val_auprc": 0.2666,
+  "test_auroc": 0.6258,
+  "test_auprc": 0.3179,
+  "tn": 3526,
+  "fp": 0,
+  "fn": 974,
+  "tp": 0
+}

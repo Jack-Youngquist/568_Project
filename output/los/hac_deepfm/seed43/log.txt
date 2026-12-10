@@ -1,0 +1,32 @@
+[load] 4.3s
+[cohort] task=los samples=45006 positives=9423 (20.94%) split=36011/4495/4500
+[prep] fit on train_ds + encoded splits in 4.5s
+[model] hac_deepfm params=523,769
+epoch  0/10 | train_loss=0.6426 | val_auroc=0.5859 | val_auprc=0.2603 *best*
+epoch  1/10 | train_loss=0.5247 | val_auroc=0.5910 | val_auprc=0.2635 *best*
+epoch  2/10 | train_loss=0.5120 | val_auroc=0.5969 | val_auprc=0.2669 *best*
+epoch  3/10 | train_loss=0.5087 | val_auroc=0.6012 | val_auprc=0.2711 *best*
+epoch  4/10 | train_loss=0.5073 | val_auroc=0.5952 | val_auprc=0.2679
+epoch  5/10 | train_loss=0.5029 | val_auroc=0.5855 | val_auprc=0.2597
+epoch  6/10 | train_loss=0.4962 | val_auroc=0.5787 | val_auprc=0.2526
+epoch  7/10 | train_loss=0.4861 | val_auroc=0.5745 | val_auprc=0.2507
+epoch  8/10 | train_loss=0.4650 | val_auroc=0.5684 | val_auprc=0.2434
+epoch  9/10 | train_loss=0.4355 | val_auroc=0.5561 | val_auprc=0.2336
+{
+  "task": "los",
+  "model": "hac_deepfm",
+  "seed": 43,
+  "epochs": 10,
+  "best_epoch": 3,
+  "params": 523769,
+  "train_seconds": 29.0,
+  "infer_ms_per_1k": 20.37,
+  "val_auroc": 0.6012,
+  "val_auprc": 0.2711,
+  "test_auroc": 0.6242,
+  "test_auprc": 0.3175,
+  "tn": 3526,
+  "fp": 0,
+  "fn": 973,
+  "tp": 1
+}

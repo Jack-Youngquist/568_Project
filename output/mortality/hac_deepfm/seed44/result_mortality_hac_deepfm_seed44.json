@@ -1,0 +1,18 @@
+{
+  "task": "mortality",
+  "model": "hac_deepfm",
+  "seed": 44,
+  "epochs": 10,
+  "best_epoch": 2,
+  "params": 523769,
+  "train_seconds": 29.2,
+  "infer_ms_per_1k": 20.05,
+  "val_auroc": 0.8734,
+  "val_auprc": 0.4458,
+  "test_auroc": 0.8799,
+  "test_auprc": 0.4903,
+  "tn": 4294,
+  "fp": 13,
+  "fn": 154,
+  "tp": 39
+}

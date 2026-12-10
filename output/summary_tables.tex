@@ -1,0 +1,33 @@
+% Table 1: Baseline comparison (NeurIPS 2024 format)
+\begin{table}[t]
+\centering
+\caption{Test performance (mean $\pm$ std over seeds 42, 43, 44) on the official synthetic MIMIC-III cohort (45,006 admissions; patient split seed 42).}
+\label{tab:main_results}
+\begin{tabular}{lcccc}
+\toprule
+Model & Mortality AUPRC & Mortality AUROC & Prolonged Stay AUPRC & Prolonged Stay AUROC \\
+\midrule
+Baseline (RNN) & 0.4080 $\pm$ 0.0075 & 0.8661 $\pm$ 0.0050 & 0.2898 $\pm$ 0.0056 & 0.5986 $\pm$ 0.0093 \\
+HAC-DeepFM (Ours) & \textbf{0.4798 $\pm$ 0.0116} & \textbf{0.8723 $\pm$ 0.0072} & \textbf{0.3152 $\pm$ 0.0043} & \textbf{0.6236 $\pm$ 0.0026} \\
+\midrule
+$\Delta$ (Method $-$ Baseline) & +0.0718 & +0.0062 & +0.0255 & +0.0250 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Table 2: Mortality ablation study
+\begin{table}[t]
+\centering
+\caption{Mortality ablation study (mean $\pm$ std over seeds 42, 43, 44 on the held-out test split).}
+\label{tab:ablation}
+\begin{tabular}{lcc}
+\toprule
+Model Variant & Mortality AUPRC & Mortality AUROC \\
+\midrule
+HAC-DeepFM (Full) & 0.4798 $\pm$ 0.0116 & 0.8723 $\pm$ 0.0072 \\
+Full w/o Code Attention & 0.4669 $\pm$ 0.0090 & 0.8691 $\pm$ 0.0032 \\
+Full w/o SVD Graph \& Hierarchy & 0.4595 $\pm$ 0.0106 & 0.8714 $\pm$ 0.0037 \\
+Full w/o FM, Cross-Modal \& Counts & 0.4050 $\pm$ 0.0055 & 0.8690 $\pm$ 0.0006 \\
+\bottomrule
+\end{tabular}
+\end{table}
