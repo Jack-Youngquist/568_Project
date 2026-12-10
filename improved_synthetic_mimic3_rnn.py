@@ -15,11 +15,11 @@ To Run all cases back-to-back in PowerShell paste the following lines:
         $seed = 41 + $_
 
         # Mortality: baseline, then modified weighted RNN
-        python baseline_synthetic_mimic3_rnn.py --task mortality --model rnn --seed $seed
+        python improved_synthetic_mimic3_rnn.py --task mortality --model rnn --seed $seed
         python improved_synthetic_mimic3_rnn.py --task mortality --model rnn --seed $seed --pos_weight 3 --weight_decay 0.001
 
         # LOS: baseline, then modified RNN
-        python baseline_synthetic_mimic3_rnn.py --task los --model rnn --seed $seed
+        python improved_synthetic_mimic3_rnn.py --task los --model rnn --seed $seed
         python improved_synthetic_mimic3_rnn.py --task los --model rnn --seed $seed --pos_weight 3 --weight_decay 0.001
     }
 
