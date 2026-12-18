@@ -1,0 +1,93 @@
+{
+  "winner": {
+    "positive_weight": 1,
+    "weight_decay": 0.0003
+  },
+  "finalists": [
+    {
+      "positive_weight": 1,
+      "weight_decay": 0.0003,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.4555898332723387,
+          "auroc": 0.8874537037037036,
+          "checkpoint_sha256": "da535c344e355e4b9e7625ffd54f6a1e6964afa42e11a089b1e7ce9a67aa1807"
+        },
+        {
+          "seed": 43,
+          "auprc": 0.44818518272903407,
+          "auroc": 0.8793465608465608,
+          "checkpoint_sha256": "a4da2be6f73ad36fd1d15d8fca91cb32670d7ef4c0431149f57052fed219ae22"
+        },
+        {
+          "seed": 44,
+          "auprc": 0.462719969789363,
+          "auroc": 0.8859695767195768,
+          "checkpoint_sha256": "6e27b8a13c9ca517de0d79466b3e06d4721c9d0eca107148002c7b5651079e5f"
+        }
+      ],
+      "mean_auprc": 0.4554983285969119,
+      "mean_auroc": 0.8842566137566137
+    },
+    {
+      "positive_weight": 3,
+      "weight_decay": 0.001,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.45015393379581203,
+          "auroc": 0.8848809523809524,
+          "checkpoint_sha256": "6af6719894e4ce16a0af0b2be85f5e19da503d2116f6b19e1c18beb854b24671"
+        },
+        {
+          "seed": 43,
+          "auprc": 0.4443772666990944,
+          "auroc": 0.8812645502645501,
+          "checkpoint_sha256": "6ba71123c5795d33958e6ff6af4e1f1129de4a1b6964f3844631496473a7c7e7"
+        },
+        {
+          "seed": 44,
+          "auprc": 0.446754625877498,
+          "auroc": 0.8856256613756613,
+          "checkpoint_sha256": "5dfa19967e147b06c36252db390bf07f691a028c2054628ee71828d0cb5db45c"
+        }
+      ],
+      "mean_auprc": 0.44709527545746813,
+      "mean_auroc": 0.883923721340388
+    },
+    {
+      "positive_weight": 1,
+      "weight_decay": 0.001,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.4518250292035209,
+          "auroc": 0.8844642857142856,
+          "checkpoint_sha256": "72a50b5043d8de14f556c6b56e626b0004a9e2efbf4ad055a4dff66fbfe4522e"
+        },
+        {
+          "seed": 43,
+          "auprc": 0.4425215071146946,
+          "auroc": 0.8806666666666666,
+          "checkpoint_sha256": "e40d5be92022760e6c02a997551406cbad3c87a2cf2e23c2112324b0829ed1a0"
+        },
+        {
+          "seed": 44,
+          "auprc": 0.4464012489446747,
+          "auroc": 0.8862539682539682,
+          "checkpoint_sha256": "9af8a74d835e868d021d72ce20f621baae0b65df0121692c3521a217d125920d"
+        }
+      ],
+      "mean_auprc": 0.4469159284209634,
+      "mean_auroc": 0.8837949735449735
+    }
+  ],
+  "metric": "mean validation average precision",
+  "split_seed": 42,
+  "seeds": [
+    42,
+    43,
+    44
+  ]
+}

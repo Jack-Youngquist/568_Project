@@ -1,0 +1,40 @@
+{
+  "config": {
+    "task": "mortality",
+    "model": "rnn_attention",
+    "rnn_type": "LSTM",
+    "positive_weight": 1.0,
+    "weight_decay": 0.0003,
+    "seed": 43,
+    "split_seed": 42,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "epochs": 10,
+    "batch_size": 64,
+    "checkpoint_selection": "highest validation AUROC",
+    "device": "Tesla T4",
+    "torch_version": "2.6.0+cu124"
+  },
+  "train_seconds": 107.00912908800001,
+  "best_sha256": "a4da2be6f73ad36fd1d15d8fca91cb32670d7ef4c0431149f57052fed219ae22",
+  "val": {
+    "auroc": 0.8793465608465608,
+    "auprc": 0.44818518272903407,
+    "threshold": 0.5,
+    "tn": 4287,
+    "fp": 33,
+    "fn": 116,
+    "tp": 59,
+    "predictions_sha256": "221d15b7cd0e1fd54623bfe79608ca7e2b362136dbe2d226b235b1972ca14436"
+  },
+  "test": {
+    "auroc": 0.8717234625883158,
+    "auprc": 0.4577038475547552,
+    "threshold": 0.5,
+    "tn": 4280,
+    "fp": 27,
+    "fn": 134,
+    "tp": 59,
+    "predictions_sha256": "59beb3a5f623b1c07c5b59e3ed692e304df346788ca7ae2e22341c59f14f19ae"
+  }
+}

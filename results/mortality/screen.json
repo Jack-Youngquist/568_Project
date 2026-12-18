@@ -1,0 +1,144 @@
+{
+  "grid": [
+    {
+      "positive_weight": 1,
+      "weight_decay": 0.0003,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.4555898332723387,
+          "auroc": 0.8874537037037036,
+          "checkpoint_sha256": "da535c344e355e4b9e7625ffd54f6a1e6964afa42e11a089b1e7ce9a67aa1807"
+        }
+      ],
+      "mean_auprc": 0.4555898332723387,
+      "mean_auroc": 0.8874537037037036
+    },
+    {
+      "positive_weight": 1,
+      "weight_decay": 0.001,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.4518250292035209,
+          "auroc": 0.8844642857142856,
+          "checkpoint_sha256": "72a50b5043d8de14f556c6b56e626b0004a9e2efbf4ad055a4dff66fbfe4522e"
+        }
+      ],
+      "mean_auprc": 0.4518250292035209,
+      "mean_auroc": 0.8844642857142856
+    },
+    {
+      "positive_weight": 1,
+      "weight_decay": 0.003,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.4117075285838743,
+          "auroc": 0.8709550264550264,
+          "checkpoint_sha256": "02f4c71fffb78ed4a6eeee10a8fa34f1e0c9cb6851f055230b3f6c266853e647"
+        }
+      ],
+      "mean_auprc": 0.4117075285838743,
+      "mean_auroc": 0.8709550264550264
+    },
+    {
+      "positive_weight": 3,
+      "weight_decay": 0.0003,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.41102157573745296,
+          "auroc": 0.8820767195767195,
+          "checkpoint_sha256": "7ff0d642e3829fb31c314421c89ab3bbd76de8792f9e24bc3ca08bbaf4101cf4"
+        }
+      ],
+      "mean_auprc": 0.41102157573745296,
+      "mean_auroc": 0.8820767195767195
+    },
+    {
+      "positive_weight": 3,
+      "weight_decay": 0.001,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.45015393379581203,
+          "auroc": 0.8848809523809524,
+          "checkpoint_sha256": "6af6719894e4ce16a0af0b2be85f5e19da503d2116f6b19e1c18beb854b24671"
+        }
+      ],
+      "mean_auprc": 0.45015393379581203,
+      "mean_auroc": 0.8848809523809524
+    },
+    {
+      "positive_weight": 3,
+      "weight_decay": 0.003,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.44027149121657566,
+          "auroc": 0.8811243386243386,
+          "checkpoint_sha256": "bd6f9a6d2f741f9dc56dd87bde1df3fafc817d828c7b6e9ecc163f5268a8dbd1"
+        }
+      ],
+      "mean_auprc": 0.44027149121657566,
+      "mean_auroc": 0.8811243386243386
+    },
+    {
+      "positive_weight": 9,
+      "weight_decay": 0.0003,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.4125286527428861,
+          "auroc": 0.8781547619047618,
+          "checkpoint_sha256": "adbae3321257e08fbf7d16b95eec7c59d9f4673fa81242c009893d68b9a48c58"
+        }
+      ],
+      "mean_auprc": 0.4125286527428861,
+      "mean_auroc": 0.8781547619047618
+    },
+    {
+      "positive_weight": 9,
+      "weight_decay": 0.001,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.438426737358336,
+          "auroc": 0.8786904761904761,
+          "checkpoint_sha256": "b9ff6efcae80085c6354b49c1c1558cec2dc069be9424a3aadbfe535727e2d90"
+        }
+      ],
+      "mean_auprc": 0.438426737358336,
+      "mean_auroc": 0.8786904761904761
+    },
+    {
+      "positive_weight": 9,
+      "weight_decay": 0.003,
+      "per_seed": [
+        {
+          "seed": 42,
+          "auprc": 0.43958193891790637,
+          "auroc": 0.8824642857142857,
+          "checkpoint_sha256": "5ca2f3b6fd84e2eb7c2f517002799d621032d55f04a6a0b92b526fa417d3b319"
+        }
+      ],
+      "mean_auprc": 0.43958193891790637,
+      "mean_auroc": 0.8824642857142857
+    }
+  ],
+  "finalists": [
+    {
+      "positive_weight": 3,
+      "weight_decay": 0.001
+    },
+    {
+      "positive_weight": 1,
+      "weight_decay": 0.0003
+    },
+    {
+      "positive_weight": 1,
+      "weight_decay": 0.001
+    }
+  ]
+}

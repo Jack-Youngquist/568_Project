@@ -4,3 +4,23 @@ data/
 *.h5
 *.zip
 __pycache__/
+
+# Training artifacts and local caches
+/output/
+/outputs/
+/cache/
+*.ckpt
+*.pt
+*.pth
+*.npz
+*.npy
+*.cbm
+*.pkl
+*.log
+*.tar.gz
+*.json.gz
+.ipynb_checkpoints/
+.venv/
+.env
+*.pyc
+.pytest_cache/

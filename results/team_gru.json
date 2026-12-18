@@ -1,0 +1,38 @@
+[
+  {
+    "task": "mortality",
+    "seed": 42,
+    "auroc": 0.8635,
+    "auprc": 0.3959
+  },
+  {
+    "task": "mortality",
+    "seed": 43,
+    "auroc": 0.8739,
+    "auprc": 0.428
+  },
+  {
+    "task": "mortality",
+    "seed": 44,
+    "auroc": 0.8568,
+    "auprc": 0.439
+  },
+  {
+    "task": "los",
+    "seed": 42,
+    "auroc": 0.586,
+    "auprc": 0.2694
+  },
+  {
+    "task": "los",
+    "seed": 43,
+    "auroc": 0.6029,
+    "auprc": 0.2903
+  },
+  {
+    "task": "los",
+    "seed": 44,
+    "auroc": 0.6013,
+    "auprc": 0.2771
+  }
+]

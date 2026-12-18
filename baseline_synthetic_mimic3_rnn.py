@@ -1,4 +1,4 @@
-"""EECS 568 course project baseline: in-hospital mortality on PyHealth's synthetic MIMIC-III.
+"""EECS 568 course project baseline: mortality and prolonged stay on PyHealth's synthetic MIMIC-III.
 
 Environment (Python 3.11):  pip install -r requirements.txt
 Data: unzip the official synthetic_mimic3_eecs568.zip from Canvas into ./data/ and verify it:
@@ -13,18 +13,26 @@ import os
 import sys
 import argparse
 import json
+import math
 import time
 
 import torch
 from pyhealth.datasets import MIMIC3Dataset, get_dataloader, split_by_patient
-from pyhealth.models import RETAIN, RNN, Transformer
+from pyhealth.models import Transformer
 from pyhealth.trainer import Trainer
 from pyhealth.utils import set_seed
+from models.attention_lstm import CodeAttentionRNN, MortalityRNN
+from experiments.transformer.code_transformer import CodeTransformer
+from experiments.retain.retain_paper import PaperRETAIN, PaperRETAINNoBeta, SeparateCodeRETAIN
 
 import warnings
 warnings.filterwarnings("ignore", category=UserWarning, module="pkg_resources") #silence package resource warning
 
-MODELS = {"rnn": RNN, "retain": RETAIN, "transformer": Transformer}
+MODELS = {
+    "rnn": MortalityRNN, "rnn_attention": CodeAttentionRNN, "retain": SeparateCodeRETAIN,
+    "transformer": Transformer, "code_transformer": CodeTransformer,
+    "retain_paper": PaperRETAIN, "retain_paper_no_beta": PaperRETAINNoBeta,
+}
 SPLIT_SEED = 42  # the data split is the same for every run; --seed only changes model init and training
 
 # SHA-256 of the official course files (synthetic_mimic3_eecs568.zip on Canvas)
@@ -96,19 +104,33 @@ TASKS = {"mortality": in_hospital_mortality_fn, "los": prolonged_los_fn}
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", default="./data/synthetic_mimic3", help="folder with the six official CSV files")
+    ap.add_argument("--root", default="./data", help="folder with the six official CSV files")
     ap.add_argument("--verify", action="store_true", help="check SHA-256 of the data files and exit")
     ap.add_argument("--task", choices=TASKS, default="mortality")
     ap.add_argument("--model", choices=MODELS, default="rnn")
+    ap.add_argument("--rnn_type", choices=["GRU", "LSTM"], help="cell for rnn or rnn_attention (default: GRU)")
     ap.add_argument("--epochs", type=int, default=10)
     ap.add_argument("--batch_size", type=int, default=64)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--positive_weight", type=float, default=1.0,
+                    help="multiplier on positive-label loss for rnn and rnn_attention")
     ap.add_argument("--dev", action="store_true", help="load only a small subset of patients for debugging")
     ap.add_argument("--output", default="./output")
     args = ap.parse_args()
 
     if args.verify:
         sys.exit(0 if verify(args.root) else 1)
+    model_options = {}
+    if args.rnn_type:
+        if args.model not in ("rnn", "rnn_attention"):
+            ap.error("--rnn_type applies to rnn and rnn_attention")
+        model_options["rnn_type"] = args.rnn_type
+    if args.positive_weight != 1.0:
+        if not math.isfinite(args.positive_weight) or args.positive_weight <= 0:
+            ap.error("--positive_weight must be finite and greater than zero")
+        if args.model not in ("rnn", "rnn_attention"):
+            ap.error("--positive_weight is supported for rnn and rnn_attention")
+        model_options["positive_weight"] = args.positive_weight
     set_seed(args.seed)
 
     # STEP 1: load data
@@ -124,6 +146,7 @@ def main():
 
     # STEP 2: set task and split by patient (same split for every team: seed fixed above)
     sample_dataset = base.set_task(TASKS[args.task])
+    del base  # Training only needs the extracted admission samples.
     sample_dataset.stat()
     n_pos = sum(s["label"] for s in sample_dataset.samples)
     print(f"[task] samples={len(sample_dataset)} positives={n_pos} ({n_pos / len(sample_dataset):.2%})")
@@ -145,6 +168,7 @@ def main():
         feature_keys=["conditions", "procedures", "drugs"],
         label_key="label",
         mode="binary",
+        **model_options,
     )
     print(f"[model] {args.model} params={sum(p.numel() for p in model.parameters()):,}")
 
@@ -158,6 +182,9 @@ def main():
     metrics = trainer.evaluate(test_dl)
     result = {"task": args.task, "model": args.model, "seed": args.seed, "epochs": args.epochs, "train_seconds": round(train_s),
               "test_auroc": round(float(metrics["roc_auc"]), 4), "test_auprc": round(float(metrics["pr_auc"]), 4)}
+    result["positive_weight"] = args.positive_weight
+    if args.model in ("rnn", "rnn_attention"):
+        result["rnn_type"] = args.rnn_type or "GRU"
     print(json.dumps(result, indent=1))
     with open(f"{args.output}/result_{args.task}_{args.model}_seed{args.seed}.json", "w") as f:
         json.dump(result, f, indent=1)
